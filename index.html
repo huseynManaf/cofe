@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qəhvə Dükkanı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Başlıq -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">☕ Qəhvə Dükkanı</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">Başlanğıc</a></li>
+                    <li><a href="#menu">Menyu</a></li>
+                    <li><a href="#contact">Əlaqə</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Əsas Bölmə -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Xoş Gəldiniz!</h2>
+            <p>Ən yaxşı qəhvə dadını burada tapın</p>
+            <button class="btn" onclick="scrollToMenu()">Menyu Bax</button>
+        </div>
+    </section>
+
+    <!-- Menyu Bölməsi -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Bizim Menyu</h2>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Espresso</h3>
+                    <p>Güclü və yoğun qəhvə</p>
+                    <span class="price">₼5</span>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>Kapuçino</h3>
+                    <p>Süd və köpük ilə seyrək espresso</p>
+                    <span class="price">₼7</span>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>Latte</h3>
+                    <p>Yoğun süd ilə hazırlanmış qəhvə</p>
+                    <span class="price">₼8</span>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>Mocha</h3>
+                    <p>Şokolad və qəhvənin mükəmməl birləşməsi</p>
+                    <span class="price">₼9</span>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>Türk Qəhvəsi</h3>
+                    <p>Ənənəvi türk üsulu hazırlanmış qəhvə</p>
+                    <span class="price">₼6</span>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>Americano</h3>
+                    <p>Su ilə səlliləşdirilmiş espresso</p>
+                    <span class="price">₼5</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Əlaqə Bölməsi -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Bizimlə Əlaqə</h2>
+            
+            <div class="contact-info">
+                <div class="info-item">
+                    <h3>📍 Ünvan</h3>
+                    <p>Bakı, Nizami rayonu, Nizami küçəsi 45</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3>📞 Telefon</h3>
+                    <p>+994 12 345 67 89</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3>⏰ Çalışma Saatları</h3>
+                    <p>Hər gün: 08:00 - 22:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alt Hissə -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Qəhvə Dükkanı. Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
